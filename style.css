@@ -1,0 +1,228 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* reuseable css  */
+.container {
+    width: 1400px;
+    margin: 0 auto;
+}
+.container50{
+    width: 700px;
+    margin: 0 auto;
+}
+
+section {
+    padding: 30px 0;
+}
+
+header {
+    background: url('images/heroBg.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+nav {
+    background-color: blue;
+    height: 70px;
+    line-height: 70px;
+}
+
+nav .navbar {
+    display: flex;
+    justify-content: space-between;
+}
+
+nav .navbar .logo {
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+nav .navbar .links a {
+    color: white;
+    margin-left: 20px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+nav .navbar .links a:hover {
+    border-bottom: 2px solid white;
+}
+
+.heroContents {
+    width: 100%;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.heroContents h1 {
+    font-size: 50px;
+    color: white;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.heroForm {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    width: 50%;
+}
+
+.heroForm input {
+    width: 60%;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    padding: 0 10px;
+}
+
+.heroForm input::placeholder {
+    font-size: 16px;
+    padding: 0 10px;
+}
+
+.heroForm button {
+    width: 150px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: blue;
+    color: white;
+    text-transform: capitalize;
+}
+
+.heroForm button:hover {
+    background-color: transparent;
+    border: 1px solid white;
+}
+
+
+/* our aims section */
+.ourAims {
+    background-color: whitesmoke;
+}
+
+.boxs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.box {
+    width: 250px;
+    height: 250px;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.box .icon {
+    width: 60px;
+    height: 60px;
+    background-color: blue;
+    border-radius: 50%;
+}
+
+.box h2 {
+    text-transform: capitalize;
+}
+
+.box p {
+    text-align: center;
+}
+
+.socialLinks {
+    display: flex;
+    column-gap: 5px;
+}
+
+.socialLink {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: yellow;
+}
+.text-image{
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    row-gap: 16px;
+}
+.text-image .col{
+    flex-basis: 50%; 
+    height: 400px;
+    /* width */
+}
+
+.text-image .col-right img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.text-image:nth-child(even){
+    flex-direction: row-reverse;
+
+}
+.col-left{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.col-left h2{
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.col-left p{
+    font-size: 18px;
+    line-height: 26px;
+}
+
+
+/* our feedbacks section */
+.users{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 20px;
+}
+.user{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 10px;
+}
+.profileImage{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.profileImage img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    
+}
+
